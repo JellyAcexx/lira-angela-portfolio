@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal digital archive of stories, milestones, and little moments.">
+  <title>A Life in Chapters — Personal Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <script>window.tailwind = { config: { corePlugins: { preflight: false } } };</script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="aurora.css"><link rel="stylesheet" href="projects.css"><link rel="stylesheet" href="certifications.css"><link rel="stylesheet" href="contact.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script defer src="content.js"></script><script defer src="projects-data.js"></script><script defer src="app.js"></script><script defer src="projects.js"></script><script defer src="hero.js"></script><script defer src="about.js"></script><script defer src="aurora.js"></script><script defer src="certifications.js"></script><script defer src="contact-data.js"></script><script defer src="contact.js"></script>
+</head>
+<body>
+<header class="header"><a class="brand transition-colors" href="#home">LIRA ANGELA.</a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i data-lucide="menu" aria-hidden="true">&#9776;</i></button><nav class="nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav><button class="theme-toggle" aria-label="Switch color theme" title="Switch color theme">?</button></header>
+<main>
+<section id="home" class="hero wrap relative">
+  <div class="hero-copy">
+    <p class="hero-greeting">Hello, I'm</p>
+    <h1 aria-label="LIRA ANGELA R. ATA"><span class="typewriter-name" id="hero-name" aria-hidden="true"><span class="typewriter-line typewriter-first">LIRA ANGELA</span><span class="typewriter-line typewriter-second">R. ATA</span></span></h1>
+    <p class="hero-role">BS Information Technology</p>
+  </div>
+  <div class="hero-portrait">
+    <img src="formalpic-transparent.png" alt="Formal portrait of Lira Angela R. Ata" fetchpriority="high">
+  </div>
+</section>
+
+<section id="about" class="section wrap about">
+  <div class="about-columns">
+    <div class="about-left">
+  <div class="about-heading">
+    <h2>About Me<span>.</span></h2>
+  </div>
+    <div class="about-story">
+      <p>I'm a curious and goal-driven BS Information Technology student majoring in Network Technology. I have a strong interest in computer hardware, networking, IoT development, and technical documentation. I enjoy exploring how technologies work, solving technical problems, and organizing information into clear and structured documentation. I value independence, creativity, and continuous learning, and I am always open to exploring new technologies and developing my skills.</p>
+
+    </div>
+    </div>
+    <div class="about-right">
+  <div class="skills-header"><h3>Technical Skills</h3></div>
+  <div class="skills-grid">
+    <article class="skill-card"><h4>Database Management</h4><div class="skill-items">
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><i data-lucide="database" aria-hidden="true"></i></span><span class="skill-name">SQL</span></div>
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" loading="lazy" onerror="this.hidden=true"></span><span class="skill-name">PostgreSQL</span></div>
+    </div></article>
+    <article class="skill-card"><h4>IoT Development</h4><div class="skill-items">
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="https://cdn.simpleicons.org/espressif/E7352C" alt="" loading="lazy" onerror="this.hidden=true"></span><span class="skill-name">ESP32</span></div>
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/arduino/arduino-original.svg" alt="" loading="lazy" onerror="this.hidden=true"></span><span class="skill-name">Arduino IDE</span></div>
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><i data-lucide="radio" aria-hidden="true"></i></span><span class="skill-name">Sensor Integration</span></div>
+    </div></article>
+    <article class="skill-card"><h4>UI/UX Design</h4><div class="skill-items">
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" alt="" loading="lazy" onerror="this.hidden=true"></span><span class="skill-name">Figma</span></div>
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="" loading="lazy" onerror="this.hidden=true"></span><span class="skill-name">Canva</span></div>
+    </div></article>
+    <article class="skill-card"><h4>Productivity Tools</h4><div class="skill-items">
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="https://api.iconify.design/vscode-icons/file-type-word.svg" alt="" loading="lazy" onerror="this.hidden=true"></span><span class="skill-name">Microsoft Word</span></div>
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="https://api.iconify.design/vscode-icons/file-type-excel.svg" alt="" loading="lazy" onerror="this.hidden=true"></span><span class="skill-name">Excel</span></div>
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="https://api.iconify.design/vscode-icons/file-type-powerpoint.svg" alt="" loading="lazy" onerror="this.hidden=true"></span><span class="skill-name">PowerPoint</span></div>
+    </div></article>
+    <article class="skill-card"><h4>Device Management</h4><div class="skill-items">
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/windows8/windows8-original.svg" alt="" loading="lazy" onerror="this.hidden=true"></span><span class="skill-name">Windows Configuration</span></div>
+      <div class="skill-item"><span class="skill-icon" aria-hidden="true"><i data-lucide="wrench" aria-hidden="true"></i></span><span class="skill-name">Troubleshooting</span></div>
+    </div></article>
+  </div>
+    </div>
+  </div>
+</section>
+<section id="education" class="section wrap about education-section" aria-labelledby="education-heading">
+      <div class="education-timeline">
+        <h2 id="education-heading">Education</h2>
+        <div class="education-entries">
+          <article class="education-entry">
+            <div class="education-marker"><img src="images/schools/COLLEGE.jpg" alt="Batangas State University logo" loading="lazy"></div>
+            <div class="education-entry-card"><div class="education-entry-top"><span>HIGHER EDUCATION</span><span class="education-year">2023&ndash;2027 (Expected)</span></div>
+              <h4>Batangas State University &ndash; The National Engineering University<br>ARASOF-Nasugbu Campus</h4>
+              <p class="education-program">Bachelor of Science in Information Technology<br>Major in Network Technology</p>
+              <p class="education-location">Nasugbu, Batangas</p>
+              <p class="education-description">Throughout my college journey, I developed practical knowledge in networking, computer hardware, web development, and system design. My academic experiences strengthened my technical skills, problem-solving abilities, and interest in developing technology-based solutions and technical documentation.</p>
+              <div class="education-tags"><span>Web Development</span><span>UI/UX Design</span><span>Device Configuration</span><span>Networking</span><span>IoT Development</span><span>Technical Documentation</span></div>
+            </div>
+          </article>
+          <article class="education-entry">
+            <div class="education-marker"><img src="images/schools/SENIOR.jpg" alt="Nicolites Montessori School logo" loading="lazy"></div>
+            <div class="education-entry-card"><div class="education-entry-top"><span>SENIOR HIGH SCHOOL</span><span class="education-year">2022&ndash;2023</span></div>
+              <h4>Nicolites Montessori School</h4><p class="education-program">Technical-Vocational-Livelihood (TVL) Strand</p><p class="education-location">Barangay 4, San Roque, Nasugbu, Batangas</p>
+              <p class="education-description">My senior high school education introduced me to practical and technical learning. It helped me develop hands-on skills, adaptability, and a growing interest in technology while preparing me for higher education.</p>
+            </div>
+          </article>
+          <article class="education-entry">
+            <div class="education-marker"><img src="images/schools/HIGHSCHOOL.jpg" alt="Bunducan National High School logo" loading="lazy"></div>
+            <div class="education-entry-card"><div class="education-entry-top"><span>JUNIOR HIGH SCHOOL</span><span class="education-year">2020&ndash;2021</span></div>
+              <h4>Bunducan National High School</h4><p class="education-program">Secondary Education</p><p class="education-location">Barangay Bunducan, Nasugbu, Batangas</p>
+              <p class="education-description">My junior high school years helped me strengthen my academic foundation, communication skills, and sense of responsibility. These experiences encouraged me to explore my interests and become more independent in learning.</p>
+            </div>
+          </article>
+          <article class="education-entry">
+            <div class="education-marker"><img src="images/schools/ELEMENTARY.jpg" alt="Bunducan Elementary School logo" loading="lazy"></div>
+            <div class="education-entry-card"><div class="education-entry-top"><span>ELEMENTARY EDUCATION</span><span class="education-year">2016&ndash;2017</span></div>
+              <h4>Bunducan Elementary School</h4><p class="education-program">Primary Education</p><p class="education-location">Barangay Bunducan, Nasugbu, Batangas</p>
+              <p class="education-description">My elementary education established the foundation of my learning journey, developing my curiosity, discipline, and eagerness to discover new things.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+</section>
+
+<section id="projects" class="section wrap projects-section reveal">
+  <div class="projects-heading"><div><p class="projects-kicker">SELECTED WORK</p><h2>Projects</h2><p>A closer look at the things I've worked on and learned from.</p></div><div class="project-controls" aria-label="Project carousel controls"><button type="button" class="project-prev" aria-label="Previous project">&#8592;</button><button type="button" class="project-next" aria-label="Next project">&#8594;</button></div></div>
+  <div class="project-track" id="project-list" aria-label="Projects" tabindex="0"></div>
+</section>
+<section id="certifications" class="section wrap certifications reveal" aria-labelledby="certifications-heading">
+  <div class="certifications-heading"><h2 id="certifications-heading">Certifications</h2></div>
+  <div class="certifications-grid">
+    <article class="certificate-card featured-certificate">
+      <p class="certificate-label">FEATURED CERTIFICATION</p>
+      <button type="button" class="certificate-image" data-certificate="featured" aria-label="Enlarge IT Specialist certificate"><img src="images/certifications/CERTIPORT.png" alt="IT Specialist Device Configuration and Management certificate" loading="lazy"></button>
+      <div class="certificate-copy"><h3>IT Specialist &ndash; Device Configuration and Management</h3><p class="certificate-issuer">Certiport</p><p class="certificate-date">Awarded: December 15, 2025</p><p class="certificate-description">This certification validates my foundational competency in device configuration and management, including system settings, device maintenance, and troubleshooting. It demonstrates my commitment to developing practical IT skills aligned with my background in Network Technology.</p><button type="button" class="certificate-action" data-certificate="featured">View Certificate</button></div>
+    </article>
+    <article class="certificate-card cisco-certificate" aria-label="Cisco Networking Academy certificates">
+      <div class="certificate-top"><p class="certificate-label">CISCO NETWORKING ACADEMY</p><div class="certificate-controls"><button type="button" class="certificate-previous" aria-label="Previous certificate">&#8592;</button><button type="button" class="certificate-next" aria-label="Next certificate">&#8594;</button></div></div>
+      <div class="certificate-carousel" aria-label="Cisco certificate carousel" tabindex="0">
+        <button type="button" class="certificate-image cisco-image" data-certificate="cisco" data-index="0" data-position="active" aria-label="Enlarge CCNA Enterprise Networking certificate"><img src="images/certifications/CERT1.png" alt="CCNA Enterprise Networking, Security, and Automation certificate" loading="lazy" draggable="false"></button>
+        <button type="button" class="certificate-image cisco-image" data-certificate="cisco" data-index="1" data-position="next" aria-label="Enlarge CCNA Switching and Routing certificate"><img src="images/certifications/CERT2.png" alt="CCNA Switching, Routing, and Wireless Essentials certificate" loading="lazy" draggable="false"></button>
+        <button type="button" class="certificate-image cisco-image" data-certificate="cisco" data-index="2" data-position="hidden" aria-label="Show Data Analytics Essentials certificate"><img src="images/certifications/CERT3.png" alt="Data Analytics Essentials certificate" loading="lazy" draggable="false"></button>
+        <button type="button" class="certificate-image cisco-image certificate-pending" data-certificate="cisco" data-index="3" data-position="previous" aria-label="Show upcoming Cybersecurity Essentials"><span><i data-lucide="shield-check" aria-hidden="true"></i><strong>Cybersecurity Essentials</strong><small>Upcoming &middot; Certificate processing</small></span></button>
+      </div>
+      <div class="certificate-dots" role="group" aria-label="Choose a Cisco certificate"><button type="button" class="certificate-dot active" aria-label="Certificate 1" aria-pressed="true" data-slide="0"></button><button type="button" class="certificate-dot" aria-label="Certificate 2" aria-pressed="false" data-slide="1"></button><button type="button" class="certificate-dot" aria-label="Certificate 3" aria-pressed="false" data-slide="2"></button><button type="button" class="certificate-dot" aria-label="Upcoming Cybersecurity Essentials" aria-pressed="false" data-slide="3"></button></div>
+      <div class="certificate-copy" aria-live="polite"><h3 id="cisco-title">CCNA: Enterprise Networking, Security, and Automation</h3><p class="certificate-issuer">Cisco Networking Academy</p><p class="certificate-date" id="cisco-date">Completed: February 3, 2026</p></div>
+    </article>
+  </div>
+  <dialog class="certificate-lightbox" aria-label="Certificate full-size view"><button type="button" class="certificate-close" aria-label="Close certificate">&times;</button><img src="" alt=""><p class="certificate-caption"></p></dialog>
+</section>
+
+
+<section id="contact" class="contact-section section" aria-labelledby="contact-heading">
+  <div class="wrap contact-layout">
+    <div class="contact-info reveal">
+      <h2 id="contact-heading">Contact</h2>
+      <div class="contact-details">
+        <div class="contact-detail"><span class="contact-icon"><i data-lucide="mail" aria-hidden="true"></i></span><div class="contact-detail-copy"><span>Email Address</span><a data-contact="email" aria-disabled="true">Add email address</a></div><button type="button" class="contact-copy" data-copy="email" aria-label="Copy email address" title="Copy email address"><i data-lucide="copy" aria-hidden="true"></i></button></div>
+        <div class="contact-detail"><span class="contact-icon"><i data-lucide="phone" aria-hidden="true"></i></span><div class="contact-detail-copy"><span>Phone Number</span><a data-contact="phone" aria-disabled="true">Add phone number</a></div><button type="button" class="contact-copy" data-copy="phone" aria-label="Copy phone number" title="Copy phone number"><i data-lucide="copy" aria-hidden="true"></i></button></div>
+        <div class="contact-detail"><span class="contact-icon"><i data-lucide="map-pin" aria-hidden="true"></i></span><div class="contact-detail-copy"><span>Location</span><p>Nasugbu, Batangas, Philippines</p></div></div>
+        <div class="contact-detail"><span class="contact-icon"><i data-lucide="languages" aria-hidden="true"></i></span><div class="contact-detail-copy"><span>Languages</span><p>English and Filipino</p></div></div>
+      </div>
+      <p class="contact-copy-status" role="status" aria-live="polite"></p>
+      <div class="contact-socials" aria-label="Social media and resume"><a data-contact="facebook" aria-disabled="true"><i data-lucide="facebook" aria-hidden="true"></i>Facebook</a><a class="resume-link" data-contact="resume" aria-disabled="true"><i data-lucide="file-text" aria-hidden="true"></i>View Resume (PDF)</a></div>
+    </div>
+  </div>
+</section>
+</main><footer class="footer wrap contact-footer"><span>&copy; 2026 Lira Angela R. Ata. All rights reserved.</span></footer>
+</body></html>

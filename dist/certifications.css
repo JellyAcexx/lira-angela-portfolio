@@ -1,0 +1,81 @@
+/* Certifications */
+.certifications-heading{margin-bottom:30px}
+.certifications-heading h2{font:800 clamp(2.2rem,4vw,3.5rem)/1.1 var(--sans);letter-spacing:-.04em;margin:0}
+.certifications-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.certificate-card{display:flex;flex-direction:column;min-width:0;padding:22px;background:var(--glass);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px rgba(4,28,35,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.certificate-label{font-size:.72rem;font-weight:700;letter-spacing:.12em;color:var(--accent);margin:0 0 14px}
+.certificate-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;min-height:36px}
+.certificate-top .certificate-label{margin:0}
+.featured-certificate>.certificate-label{min-height:36px;display:flex;align-items:center}
+.certificate-image{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:3/2;padding:0;overflow:hidden;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:9px;cursor:zoom-in}
+.certificate-image img{display:block;width:100%;height:100%;object-fit:contain}
+.certificate-copy{padding-top:20px}
+.certificate-copy h3{font:700 1.15rem/1.35 var(--sans);letter-spacing:-.02em;margin:0 0 8px}
+.certificate-issuer{font-size:.9rem;font-weight:700;color:var(--accent);margin:0 0 6px}
+.certificate-date{font-size:.82rem;color:var(--muted);line-height:1.55;margin:0 0 12px}
+.certificate-description{font-size:.9rem;line-height:1.65;color:var(--muted);margin:12px 0 0}
+.certificate-action{display:inline-flex;align-items:center;justify-content:center;padding:10px 15px;border:1px solid transparent;border-radius:8px;background:var(--accent-dark);color:#fff;font:700 .85rem var(--sans);cursor:pointer;transition:transform .2s,opacity .2s}
+.featured-certificate .certificate-action{margin-top:18px}
+.certificate-action:hover{transform:translateY(-2px);opacity:.9}
+.certificate-controls{display:flex;gap:7px}
+.certificate-controls button{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--ink);cursor:pointer;font-size:1rem}
+.certificate-controls button:hover{background:var(--tint)}
+.certificate-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:auto;padding-top:15px}
+.certificate-secondary{border-color:var(--line);background:var(--tint);color:var(--ink)}
+.certificate-dots{display:flex;align-items:center;gap:8px}
+.certificate-dot{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:var(--line);cursor:pointer}
+.certificate-dot.active{background:var(--accent);box-shadow:0 0 0 3px var(--tint)}
+.cisco-certificate{touch-action:pan-y}
+.certificate-lightbox{width:min(1200px,94vw);max-width:94vw;max-height:94vh;padding:45px 15px 15px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);overflow:auto}
+.certificate-lightbox::backdrop{background:rgba(0,10,15,.86)}
+.certificate-lightbox img{width:100%;height:auto;max-height:75vh;object-fit:contain}
+.certificate-close{position:absolute;right:12px;top:6px;width:35px;height:35px;border:0;background:transparent;color:var(--ink);font-size:2rem;line-height:1;cursor:pointer}
+.certificate-caption{text-align:center;font-size:.9rem;font-weight:700;margin:10px 0 0}
+@media(min-width:721px) and (max-width:1100px){.header{gap:12px}.header .nav{gap:9px}.header .nav a{font-size:.72rem}.header .brand{font-size:1.1rem}}
+@media(max-width:720px){.certifications-grid{grid-template-columns:1fr;gap:16px}.certificate-card{padding:18px}.certifications-heading{margin-bottom:22px}}
+@media(prefers-reduced-motion:reduce){.certificate-action{transition:none}.certificate-action:hover{transform:none}}
+
+/* The Cisco certificates sit directly on the page and slide together. */
+.certifications .cisco-certificate{padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.certificate-carousel{display:flex;width:100%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;touch-action:pan-y;cursor:grab;user-select:none}
+.certificate-carousel::-webkit-scrollbar{display:none}
+.certificate-carousel.is-dragging{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.certificate-carousel .cisco-image{flex:0 0 100%;scroll-snap-align:start;border:0;border-radius:0;background:transparent;cursor:inherit}
+.certificate-carousel .cisco-image img{pointer-events:none;user-select:none}
+.cisco-certificate .certificate-dots{justify-content:center;margin:14px 0 0}
+.cisco-certificate .certificate-copy{padding-top:18px}
+.cisco-certificate .certificate-date{margin-bottom:0}
+@media(prefers-reduced-motion:reduce){.certificate-carousel{scroll-behavior:auto}}
+
+/* Keep Projects and Certifications close together. */
+#projects{padding-bottom:40px}
+#certifications{padding-top:40px}
+@media(max-width:720px){#projects{padding-bottom:30px}#certifications{padding-top:30px}}
+
+/* Cisco coverflow: layered images without an outer card. */
+.certificate-carousel{display:block;position:relative;aspect-ratio:3/2;overflow:hidden;perspective:1100px;touch-action:pan-y}
+.certificate-carousel.is-dragging{cursor:grabbing}
+.certificate-carousel .cisco-image{position:absolute;left:16%;top:16%;width:68%;height:68%;aspect-ratio:auto;overflow:visible;transform-style:preserve-3d;transition:transform .55s ease,opacity .55s ease}
+.certificate-carousel .cisco-image img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 12px 15px rgba(4,28,35,.16))}
+.certificate-carousel .cisco-image[data-position="active"]{z-index:3;opacity:1;transform:translateX(var(--drag-offset,0px)) scale(1)}
+.certificate-carousel .cisco-image[data-position="previous"]{z-index:1;opacity:.8;transform:translateX(calc(-23% + var(--drag-offset,0px))) scale(.84) rotateY(14deg)}
+.certificate-carousel .cisco-image[data-position="next"]{z-index:2;opacity:.8;transform:translateX(calc(23% + var(--drag-offset,0px))) scale(.84) rotateY(-14deg)}
+.certificate-carousel.is-dragging .cisco-image{transition:none}
+.certificate-carousel.gsap-powered .cisco-image{transition:none}
+@media(prefers-reduced-motion:reduce){.certificate-carousel .cisco-image{transition:none}}
+
+.certificate-carousel .cisco-image[data-position="hidden"]{z-index:0;opacity:0;pointer-events:none;transform:scale(.84)}
+.certificate-carousel .certificate-pending{display:flex;align-items:center;justify-content:center;background:var(--tint);color:var(--ink)}
+.certificate-pending>span{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px;text-align:center}
+.certificate-pending svg{width:32px;height:32px;color:var(--accent)}
+.certificate-pending strong{font-size:1rem;line-height:1.35}
+.certificate-pending small{font-size:.8rem;color:var(--muted)}
+
+/* Center the mobile menu icon inside its circular button. */
+@media(max-width:720px){.header .menu-toggle{display:flex;align-items:center;justify-content:center;padding:0;line-height:1}.header .menu-toggle svg{display:block;flex:none;margin:0}}
+
+/* More compact navigation bar. */
+.header{height:68px}
+.header .brand{font-size:1.25rem}
+.header .theme-toggle,.header .menu-toggle{width:35px;height:35px}
+@media(max-width:720px){.header{height:62px}.header .nav{top:61px}.header .brand{font-size:1.1rem}}

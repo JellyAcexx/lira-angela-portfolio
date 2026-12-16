@@ -1,0 +1,119 @@
+/* Aurora theme. Existing layout and content remain in styles.css. */
+:root{
+  --bg:#edf6f5;--paper:rgba(255,255,255,.58);--ink:#102b39;--muted:#415c66;
+  --accent:#087e71;--accent-dark:#0b625f;--line:rgba(32,94,99,.2);--tint:rgba(195,229,224,.55);
+  --aurora-base:#eaf5f3;--glass:rgba(255,255,255,.53);--header-glass:rgba(241,250,248,.78);
+  --glow:rgba(13,148,136,.11);--section-wash:rgba(220,242,238,.38);
+}
+[data-theme=dark]{
+  --bg:#071522;--paper:rgba(19,40,54,.68);--ink:#edf8f7;--muted:#b7ced0;
+  --accent:#74dfc7;--accent-dark:#0d756b;--line:rgba(172,233,222,.19);--tint:rgba(35,91,88,.28);
+  --aurora-base:#071522;--glass:rgba(17,43,54,.6);--header-glass:rgba(6,22,33,.78);
+  --glow:rgba(68,222,197,.1);--section-wash:rgba(15,45,52,.34);
+}
+html{background:var(--aurora-base)}
+body{background:transparent;isolation:isolate}
+body::before{content:'';position:fixed;inset:-18%;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 18% 14%,rgba(39,173,141,.22),transparent 40%),radial-gradient(ellipse at 83% 23%,rgba(49,174,192,.18),transparent 36%),radial-gradient(ellipse at 55% 83%,rgba(117,103,190,.13),transparent 38%),var(--aurora-base);animation:aurora-drift 22s ease-in-out infinite alternate;will-change:transform}
+body::after{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:0;background:radial-gradient(420px circle at var(--pointer-x,50%) var(--pointer-y,50%),var(--glow),transparent 70%);transition:opacity .5s ease}
+body.aurora-pointer::after{opacity:1}
+@keyframes aurora-drift{from{transform:translate3d(-2%,0,0) scale(1)}to{transform:translate3d(2%,-2%,0) scale(1.04)}}
+.header{background:var(--header-glass);border-color:var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.header .brand,.hero h1,.about .about-heading h2,.about .skills-header h3{color:var(--ink)}
+.header .nav a{color:var(--muted)}
+.header .nav a:hover,.header .nav a:focus-visible{color:var(--accent)}
+.theme-toggle,.menu-toggle{background:var(--glass);border-color:var(--line)}
+.tinted,.gallery-section,[data-theme=dark] .gallery-section{background:var(--section-wash)}
+.about .education-card,.timeline-panel{background:var(--glass);border:1px solid var(--line);box-shadow:0 18px 45px rgba(4,28,35,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.about .education-card{border-radius:16px}
+.timeline-panel{border-radius:16px}
+.about .about-icon,.about .skill-tags span{background:var(--tint)}
+.project-img,.gallery-grid figure{border-radius:12px}
+.project-img{border:1px solid var(--line)}
+.project,.journal-entry{transition:transform .3s ease}
+.project:hover{transform:translateY(-4px)}
+.journal-entry:hover{transform:translateX(4px)}
+.project-meta,.timeline-tab.active span,.timeline-year,.journal-date,.gallery-grid figcaption span{color:var(--accent)}
+.timeline-tabs{border-color:var(--line)}
+.timeline-tab:after{background:var(--muted)}
+.timeline-tab.active:after{background:var(--accent);box-shadow:0 0 0 5px var(--bg),0 0 0 6px var(--accent)}
+.quote,[data-theme=dark] .quote{color:var(--accent)}
+.contact,[data-theme=dark] .contact{background:linear-gradient(120deg,rgba(5,54,59,.96),rgba(19,34,66,.96));color:#f3fffc}
+.contact .section-kicker,.contact h2 em{color:#8de4d1}
+.contact-inner>p:not(.section-kicker),.contact-bottom{color:#d1e9e6}
+.button,[data-theme=dark] .button:not(.button-light){background:#087a6d;color:#fff}
+.button:hover,[data-theme=dark] .button:not(.button-light):hover{background:#075e57}
+.button-light,[data-theme=dark] .button-light{background:#e4f9f3;color:#123b37}
+.button-light:hover{background:#c8f0e7}
+@media(max-width:720px){.nav{background:var(--header-glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}}
+@media(prefers-reduced-motion:reduce){body::before{animation:none;will-change:auto}body::after{display:none}.project,.journal-entry{transition:none}.project:hover,.journal-entry:hover{transform:none}}
+
+/* Portrait glow and soft lower edge */
+.hero-portrait{position:relative;isolation:isolate;max-width:500px;background:transparent;border:0;box-shadow:none}
+.hero-portrait::before{content:'';position:absolute;z-index:-1;inset:-18%;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,rgba(43,190,158,.24) 0%,rgba(35,170,184,.13) 32%,rgba(112,104,185,.06) 48%,transparent 70%)}
+.hero-portrait img{width:100%;height:auto;object-fit:contain;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 100%)}
+[data-theme=dark] .hero-portrait::before{background:radial-gradient(ellipse at 50% 48%,rgba(46,192,162,.28) 0%,rgba(39,159,182,.17) 32%,rgba(110,98,185,.1) 48%,transparent 70%)}
+@media(max-width:720px){.hero-portrait{max-width:430px}}
+
+/* Editorial portrait: the arch shares the portrait's bottom edge. */
+.hero-portrait::before,.hero-portrait::after{content:none}
+.hero-portrait::before{content:'';position:absolute;z-index:-1;inset:14% 0 0;border-radius:50% 50% 0 0 / 44% 44% 0 0;background:#6a9995;pointer-events:none}
+[data-theme=dark] .hero-portrait::before{background:#315c62}
+.hero-portrait img{display:block;width:100%;height:auto;object-fit:contain;-webkit-mask-image:none;mask-image:none}
+
+/* Continue the aurora background directly from the hero into About. */
+.hero{padding-bottom:45px}
+#about{padding-top:55px}
+@media(max-width:720px){.hero{padding-bottom:30px}#about{padding-top:45px}}
+
+/* Education timeline */
+.about .education-timeline{margin-top:34px}
+.about .education-timeline>h3{font:700 1.6rem/1.2 var(--sans);letter-spacing:-.035em;margin:0 0 25px}
+.about .education-entries{position:relative;display:grid;gap:20px}
+.about .education-entries::before{content:'';position:absolute;left:27px;top:27px;bottom:27px;width:1px;background:var(--line)}
+.about .education-entry{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start}
+.about .education-marker{position:relative;z-index:1;width:56px;height:56px;display:flex;align-items:center;justify-content:center;padding:6px;background:#fff;border:1px solid var(--line);border-radius:50%;box-shadow:0 4px 14px rgba(4,28,35,.1)}
+.about .education-marker img{width:100%;height:100%;object-fit:contain}
+.about .education-entry-card{min-width:0;padding:22px;background:var(--glass);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 28px rgba(4,28,35,.08);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.about .education-entry-top{display:flex;justify-content:space-between;align-items:start;gap:10px;margin-bottom:13px;color:var(--accent);font-size:.7rem;font-weight:700;letter-spacing:.07em}
+.about .education-year{color:var(--muted);font-size:.75rem;letter-spacing:0;text-align:right;white-space:nowrap}
+.about .education-entry-card h4{font:700 1rem/1.4 var(--sans);margin:0 0 10px}
+.about .education-program{font-size:.9rem;line-height:1.55;font-weight:600;margin:0 0 9px}
+.about .education-location{font-size:.82rem;font-weight:600;color:var(--accent);margin:0 0 12px}
+.about .education-description{font-size:.9rem;line-height:1.65;color:var(--muted);margin:0}
+.about .education-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.about .education-tags span{padding:5px 9px;border-radius:6px;background:var(--tint);font-size:.75rem;line-height:1.35;font-weight:600;color:var(--ink)}
+@media(max-width:480px){.about .education-entry{grid-template-columns:44px minmax(0,1fr);gap:10px}.about .education-marker{width:44px;height:44px;padding:5px}.about .education-entries::before{left:21px;top:22px;bottom:22px}.about .education-entry-card{padding:16px}.about .education-entry-top{flex-wrap:wrap}.about .education-year{margin-left:auto}}
+
+/* Give longer skill labels room to wrap naturally. */
+.about .skill-card,.about .skill-card:nth-child(n+4){grid-template-columns:minmax(125px, .7fr) minmax(0,1.3fr);gap:20px;padding:17px 0}
+.about .skill-items{gap:14px 20px}
+.about .skill-item{max-width:none}
+.about .skill-name{overflow-wrap:normal;word-break:normal}
+.about .education-entry-card{padding:24px}
+@media(max-width:480px){.about .skill-card,.about .skill-card:nth-child(n+4){grid-template-columns:1fr;gap:10px}.about .education-entry-card{padding:18px}}
+
+/* Slightly larger hero portrait and its matching arch. */
+.hero-portrait{width:106%;max-width:530px}
+@media(max-width:720px){.hero-portrait{width:100%;max-width:460px}}
+
+@media(max-width:720px){#about .about-story>p{text-align:justify}}
+
+/* Keep paragraph alignment consistent across portfolio pages. */
+p{text-align:justify}
+
+/* Full-width education section following the two-column introduction. */
+#about{padding-bottom:45px}
+.education-section{padding-top:45px}
+.education-section .education-timeline{margin-top:0}
+.education-section .education-timeline>h2{font:800 clamp(2rem,2.8vw,2.7rem)/1.15 var(--sans);letter-spacing:-.045em;margin:0 0 30px}
+@media(min-width:721px) and (max-width:1100px){.header .nav{gap:12px}.header .nav a{font-size:.75rem}.header .brand{font-size:1.25rem}}
+@media(max-width:720px){#about{padding-bottom:30px}.education-section{padding-top:35px}}
+
+/* Keep each logo image inside its circular timeline marker. */
+.about .education-marker{overflow:hidden}
+.about .education-marker img{width:88%;height:88%;object-fit:contain}
+
+/* Education cards reveal as they enter the viewport. */
+.education-entry.education-reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.education-entry.education-reveal.education-visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.education-entry.education-reveal{opacity:1;transform:none;transition:none}}
